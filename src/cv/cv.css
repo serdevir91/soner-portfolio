@@ -42,3 +42,4 @@
   .cv-row > span:last-child { white-space: normal; color: #444; }
   .cv-sub > span:last-child { display: none; }
 }
+.cv-sheet h1, .cv-sheet h2 { font-family: inherit; }

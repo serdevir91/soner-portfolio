@@ -2,7 +2,7 @@
 
 React + Vite portfolio with a built-in content editor and a CV that is generated from the same data.
 
-- Live: https://serdevir91.github.io/soner-portfolio/
+- Live: https://erdevirlabs.com/portfolio/ (the server copies the `site` branch, which the GitHub Action writes; the GitHub Pages copy forwards there)
 - CV preview: `#/cv` · Content editor: `#/admin`
 
 ## Development

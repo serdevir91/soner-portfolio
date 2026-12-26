@@ -59,7 +59,7 @@
   },
   "studio": {
     "name": "Erdevir Labs",
-    "url": "https://serdevir91.github.io/",
+    "url": "https://erdevirlabs.com/",
     "description": {
       "en": "My app studio. Every app with its store links and privacy pages is listed there.",
       "tr": "Uygulama stüdyom. Tüm uygulamalar, mağaza bağlantıları ve gizlilik sayfaları orada."
@@ -663,6 +663,42 @@
   ],
   "apps": [
     {
+      "id": "tezgah",
+      "name": "TEZGAH",
+      "tagline": {
+        "en": "Manufacturing macros inside SOLIDWORKS.",
+        "tr": "SolidWorks için eklenti: makrolar ve yapay zekâ bağlantısı."
+      },
+      "description": {
+        "en": "A ribbon tab for sheet metal, profiles, drawings and assemblies, plus a bridge so an AI assistant can work with the open model. Beta.",
+        "tr": "SolidWorks için eklenti: makrolar ve yapay zekâ bağlantısı."
+      },
+      "icon": "apps/tezgah/icon.png",
+      "category": {
+        "en": "SolidWorks add-in",
+        "tr": "SolidWorks eklentisi"
+      },
+      "platforms": [
+        "Windows"
+      ],
+      "playStoreUrl": "",
+      "microsoftStoreUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/tezgah/",
+      "githubUrl": "https://github.com/serdevir91/tezgah",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "21 macros, most with a dry run",
+          "Batch STEP and DXF export",
+          "Connects to AI assistants over MCP",
+          "Open source"
+        ],
+        "tr": []
+      },
+      "version": "",
+      "testFlightUrl": ""
+    },
+    {
       "id": "parca_takip_erp",
       "name": "Parça Takip ERP",
       "tagline": {
@@ -673,7 +709,7 @@
         "en": "An ERP for manufacturing companies that runs on your own server: projects, BOMs, drawings, purchasing, stock, work orders, sales, finance and staff.",
         "tr": "Kendi sunucunuzda çalışan, imalat firmaları için ERP: projeler, ürün ağaçları (BOM), teknik resimler, satın alma, stok, iş emirleri, satış, finans ve personel."
       },
-      "icon": "",
+      "icon": "apps/parca_takip_erp/icon.png",
       "category": {
         "en": "Manufacturing / ERP",
         "tr": "İmalat / ERP"
@@ -685,7 +721,7 @@
       ],
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
-      "webUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/parca_takip_erp/",
       "githubUrl": "https://github.com/serdevir91/parca-takip-erp",
       "screenshots": [],
       "features": {
@@ -703,6 +739,48 @@
         ]
       },
       "version": "",
+      "testFlightUrl": ""
+    },
+    {
+      "id": "openscad_ai",
+      "name": "OpenSCAD AI",
+      "tagline": {
+        "en": "An AI-assisted parametric CAD studio for the web and desktop.",
+        "tr": "Web ve masaüstü için yapay zekâ destekli parametrik CAD stüdyosu."
+      },
+      "description": {
+        "en": "Generate 3D CAD designs from text or reference sketches, refine parameters, compile geometry with OpenSCAD, preview it in 3D, and export SCAD or STL files.",
+        "tr": "Metin veya referans çizimlerden 3B CAD tasarımları üretin; parametreleri düzenleyin, OpenSCAD ile modeli derleyin, 3B önizleyin ve SCAD veya STL olarak dışa aktarın."
+      },
+      "icon": "apps/openscad_ai/icon.png",
+      "category": {
+        "en": "Engineering / CAD",
+        "tr": "Mühendislik / CAD"
+      },
+      "platforms": [
+        "Web",
+        "Windows"
+      ],
+      "webUrl": "https://erdevirlabs.com/apps/openscad_ai/",
+      "playStoreUrl": "",
+      "githubUrl": "https://github.com/serdevir91/openscad-ai",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "AI-assisted parametric modeling",
+          "OpenSCAD compilation and validation",
+          "Interactive 3D preview",
+          "SCAD and STL export"
+        ],
+        "tr": [
+          "Yapay zekâ destekli parametrik modelleme",
+          "OpenSCAD derleme ve doğrulama",
+          "Etkileşimli 3B önizleme",
+          "SCAD ve STL dışa aktarma"
+        ]
+      },
+      "version": "0.2.0",
+      "microsoftStoreUrl": "",
       "testFlightUrl": ""
     },
     {
@@ -750,7 +828,156 @@
       "version": "3.1.21",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/workout-tracker/"
+      "webUrl": "https://erdevirlabs.com/apps/workout_tracker/"
+    },
+    {
+      "id": "ferrow",
+      "name": "Ferrow",
+      "tagline": {
+        "en": "A light browser that blocks ads. Free, with no ads of its own.",
+        "tr": "Reklam engelleyicili hızlı web tarayıcısı."
+      },
+      "description": {
+        "en": "Ferrow has an ad and tracker blocker built in and shows you what it stopped on each page. It is open source, and there is nothing to buy.",
+        "tr": "Reklam engelleyicili hızlı web tarayıcısı."
+      },
+      "icon": "apps/ferrow/icon.png",
+      "category": {
+        "en": "Browser",
+        "tr": "Tarayıcı"
+      },
+      "platforms": [
+        "Windows"
+      ],
+      "playStoreUrl": "",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NBJZFPXRDNW",
+      "webUrl": "https://erdevirlabs.com/apps/ferrow/",
+      "githubUrl": "https://github.com/serdevir91/ferrow",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "Rust blocking engine with community filter lists",
+          "Tabs you are not using go to sleep",
+          "Phone, Windows and Mac",
+          "No tracking"
+        ],
+        "tr": []
+      },
+      "version": "",
+      "testFlightUrl": ""
+    },
+    {
+      "id": "yansi",
+      "name": "Yansi",
+      "tagline": {
+        "en": "Your own Mac or PC, on your phone.",
+        "tr": "Kendi bilgisayarına telefonundan bağlan."
+      },
+      "description": {
+        "en": "Yansi shows your computer’s screen on another device and lets you control it. It connects directly, encrypts everything and needs no account.",
+        "tr": "Kendi bilgisayarına telefonundan bağlan."
+      },
+      "icon": "apps/yansi/icon.png",
+      "category": {
+        "en": "Remote desktop",
+        "tr": "Uzak masaüstü"
+      },
+      "platforms": [
+        "Windows"
+      ],
+      "playStoreUrl": "",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NHR51QSFFB8",
+      "webUrl": "https://erdevirlabs.com/apps/yansi/",
+      "githubUrl": "https://github.com/serdevir91/yansi",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "Sharp, low-delay video",
+          "Touch, trackpad, keyboard and mouse",
+          "Pair once with a 6-digit code",
+          "Open source"
+        ],
+        "tr": []
+      },
+      "version": "",
+      "testFlightUrl": ""
+    },
+    {
+      "id": "core_defender",
+      "name": "Core Defender",
+      "category": {
+        "en": "Game · Roguelike defense",
+        "tr": "Oyun · Roguelike savunma"
+      },
+      "tagline": {
+        "en": "Defend the core against endless alien swarms.",
+        "tr": "Çekirdeği bitmeyen uzaylı sürülerine karşı koruyun."
+      },
+      "description": {
+        "en": "Defend the Ancient Energy Core against alien swarms. Pick hero perks, merge turrets and survive endless waves.",
+        "tr": "Kadim Enerji Çekirdeğini uzaylı sürülerine karşı savunun. Kahraman yetenekleri seçin, taretleri birleştirin, bitmeyen dalgalara dayanın."
+      },
+      "icon": "apps/core_defender/icon.png",
+      "platforms": [
+        "Android",
+        "Windows",
+        "iOS (soon)"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=www.coredefender.app",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NNHWLW1WMQL",
+      "testFlightUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/core_defender/",
+      "githubUrl": "",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "Google Play Games leaderboards and 30 achievements",
+          "Hero synergies, turret merging and scrap bounties",
+          "Godot engine, smooth 60 FPS"
+        ],
+        "tr": [
+          "Google Play Games liderlik tablosu ve 30 başarım",
+          "Kahraman sinerjileri, taret birleştirme ve hurda ödülleri",
+          "Godot motoru, akıcı 60 FPS"
+        ]
+      },
+      "version": ""
+    },
+    {
+      "id": "castaway_isles",
+      "name": "Castaway Isles",
+      "tagline": {
+        "en": "Build a pixel-art city on your own island.",
+        "tr": "Ada adası büyüyen piksel şehir kurma oyunu."
+      },
+      "description": {
+        "en": "Draw roads, paint zones and connect power and water. Cottages grow into towers when the city works.",
+        "tr": "Ada adası büyüyen piksel şehir kurma oyunu."
+      },
+      "icon": "apps/castaway_isles/icon.png",
+      "category": {
+        "en": "Game",
+        "tr": "Oyun"
+      },
+      "platforms": [
+        "Android (soon)"
+      ],
+      "playStoreUrl": "",
+      "microsoftStoreUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/castaway_isles/",
+      "githubUrl": "",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "Homes, shops, offices and industry",
+          "Power, water and a view under the ground",
+          "Reclaim land from the sea",
+          "No build timers"
+        ],
+        "tr": []
+      },
+      "version": "",
+      "testFlightUrl": ""
     },
     {
       "id": "autoshare",
@@ -798,7 +1025,7 @@
       "version": "1.0.8",
       "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PGM24F50VR8",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/autoshare/"
+      "webUrl": "https://erdevirlabs.com/apps/autoshare/"
     },
     {
       "id": "my_language_tracker",
@@ -823,7 +1050,7 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=www.mylanguagetracker.app",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/my_language_tracker/",
+      "webUrl": "https://erdevirlabs.com/apps/my_language_tracker/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -836,47 +1063,6 @@
           "A1–C1 seviyeli 4.820+ Oxford 3000 & 5000 kelimesi",
           "50 kelimelik uyarlanabilir seviye testi",
           "Stüdyo sesli aralıklı tekrar motoru"
-        ]
-      },
-      "version": ""
-    },
-    {
-      "id": "core_defender",
-      "name": "Core Defender",
-      "category": {
-        "en": "Game · Roguelike defense",
-        "tr": "Oyun · Roguelike savunma"
-      },
-      "tagline": {
-        "en": "Defend the core against endless alien swarms.",
-        "tr": "Çekirdeği bitmeyen uzaylı sürülerine karşı koruyun."
-      },
-      "description": {
-        "en": "Defend the Ancient Energy Core against alien swarms. Pick hero perks, merge turrets and survive endless waves.",
-        "tr": "Kadim Enerji Çekirdeğini uzaylı sürülerine karşı savunun. Kahraman yetenekleri seçin, taretleri birleştirin, bitmeyen dalgalara dayanın."
-      },
-      "icon": "apps/core_defender/icon.png",
-      "platforms": [
-        "Android",
-        "Windows",
-        "iOS (soon)"
-      ],
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=www.coredefender.app",
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NNHWLW1WMQL",
-      "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/core_defender/",
-      "githubUrl": "",
-      "screenshots": [],
-      "features": {
-        "en": [
-          "Google Play Games leaderboards and 30 achievements",
-          "Hero synergies, turret merging and scrap bounties",
-          "Godot engine, smooth 60 FPS"
-        ],
-        "tr": [
-          "Google Play Games liderlik tablosu ve 30 başarım",
-          "Kahraman sinerjileri, taret birleştirme ve hurda ödülleri",
-          "Godot motoru, akıcı 60 FPS"
         ]
       },
       "version": ""
@@ -905,7 +1091,7 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=www.markdownkeeper.app",
       "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P03P665MMTC",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/markdown_keeper/",
+      "webUrl": "https://erdevirlabs.com/apps/markdown_keeper/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -971,7 +1157,7 @@
       "version": "2.0.0",
       "microsoftStoreUrl": "https://apps.microsoft.com/detail/9MV22F9W72FC",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/supzip/"
+      "webUrl": "https://erdevirlabs.com/apps/supzip/"
     },
     {
       "id": "sneaky_rogue",
@@ -997,7 +1183,7 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.sneakyrogue.app",
       "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PJTFGMG98WF",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/sneaky_rogue/",
+      "webUrl": "https://erdevirlabs.com/apps/sneaky_rogue/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1062,7 +1248,7 @@
       "version": "2.1.0",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/flappy_rogue/"
+      "webUrl": "https://erdevirlabs.com/apps/flappy_rogue/"
     },
     {
       "id": "ezan_vakti",
@@ -1087,7 +1273,7 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.erdevirlabs.athan_premium",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/ezan_vakti_premium/",
+      "webUrl": "https://erdevirlabs.com/apps/ezan_vakti/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1127,7 +1313,7 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=www.roadsterchallenge.app",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/roadster_challenge/",
+      "webUrl": "https://erdevirlabs.com/apps/roadster_challenge/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1166,7 +1352,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/tillwise/",
+      "webUrl": "https://erdevirlabs.com/apps/tillwise/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1205,7 +1391,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/mixmere/",
+      "webUrl": "https://erdevirlabs.com/apps/mixmere/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1244,7 +1430,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/wherelens/",
+      "webUrl": "https://erdevirlabs.com/apps/wherelens/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1283,7 +1469,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/blockgrove/",
+      "webUrl": "https://erdevirlabs.com/apps/blockgrove/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1322,7 +1508,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/homespun/",
+      "webUrl": "https://erdevirlabs.com/apps/homespun/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1358,10 +1544,10 @@
       "platforms": [
         "iOS (soon)"
       ],
-      "playStoreUrl": "",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.erdevirlabs.unbolt",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/unbolt/",
+      "webUrl": "https://erdevirlabs.com/apps/unbolt/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1400,7 +1586,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/wordloom/",
+      "webUrl": "https://erdevirlabs.com/apps/wordloom/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1439,7 +1625,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/stridemap/",
+      "webUrl": "https://erdevirlabs.com/apps/stridemap/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1478,7 +1664,7 @@
       "playStoreUrl": "",
       "microsoftStoreUrl": "",
       "testFlightUrl": "",
-      "webUrl": "https://serdevir91.github.io/fastwell/",
+      "webUrl": "https://erdevirlabs.com/apps/fastwell/",
       "githubUrl": "",
       "screenshots": [],
       "features": {
@@ -1494,48 +1680,6 @@
         ]
       },
       "version": ""
-    },
-    {
-      "id": "openscad_ai",
-      "name": "OpenSCAD AI",
-      "tagline": {
-        "en": "An AI-assisted parametric CAD studio for the web and desktop.",
-        "tr": "Web ve masaüstü için yapay zekâ destekli parametrik CAD stüdyosu."
-      },
-      "description": {
-        "en": "Generate 3D CAD designs from text or reference sketches, refine parameters, compile geometry with OpenSCAD, preview it in 3D, and export SCAD or STL files.",
-        "tr": "Metin veya referans çizimlerden 3B CAD tasarımları üretin; parametreleri düzenleyin, OpenSCAD ile modeli derleyin, 3B önizleyin ve SCAD veya STL olarak dışa aktarın."
-      },
-      "icon": "apps/openscad_ai/icon.png",
-      "category": {
-        "en": "Engineering / CAD",
-        "tr": "Mühendislik / CAD"
-      },
-      "platforms": [
-        "Web",
-        "Windows"
-      ],
-      "webUrl": "https://serdevir91.github.io/openscad-ai/",
-      "playStoreUrl": null,
-      "githubUrl": "https://github.com/serdevir91/openscad-ai",
-      "screenshots": [],
-      "features": {
-        "en": [
-          "AI-assisted parametric modeling",
-          "OpenSCAD compilation and validation",
-          "Interactive 3D preview",
-          "SCAD and STL export"
-        ],
-        "tr": [
-          "Yapay zekâ destekli parametrik modelleme",
-          "OpenSCAD derleme ve doğrulama",
-          "Etkileşimli 3B önizleme",
-          "SCAD ve STL dışa aktarma"
-        ]
-      },
-      "version": "0.2.0",
-      "microsoftStoreUrl": "",
-      "testFlightUrl": ""
     },
     {
       "id": "stokapp",
@@ -1557,7 +1701,7 @@
         "Web",
         "Windows"
       ],
-      "playStoreUrl": null,
+      "playStoreUrl": "",
       "githubUrl": "https://github.com/serdevir91/Stokapp",
       "screenshots": [],
       "features": {
@@ -1576,7 +1720,43 @@
       },
       "version": "1.0.0",
       "microsoftStoreUrl": "",
-      "webUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/stokapp/",
+      "testFlightUrl": ""
+    },
+    {
+      "id": "doomscroll",
+      "name": "Doomscroll",
+      "tagline": {
+        "en": "Short videos from three sites in one feed.",
+        "tr": "TikTok, Reels ve Shorts tek akışta."
+      },
+      "description": {
+        "en": "TikTok, Instagram Reels and YouTube Shorts in a single feed with the same buttons everywhere. You decide how much of each.",
+        "tr": "TikTok, Reels ve Shorts tek akışta."
+      },
+      "icon": "apps/doomscroll/icon.png",
+      "category": {
+        "en": "Video",
+        "tr": "Video"
+      },
+      "platforms": [
+        "Android"
+      ],
+      "playStoreUrl": "",
+      "microsoftStoreUrl": "",
+      "webUrl": "https://erdevirlabs.com/apps/doomscroll/",
+      "githubUrl": "https://github.com/serdevir91/doomscroll",
+      "screenshots": [],
+      "features": {
+        "en": [
+          "A mix you can adjust or reset",
+          "One search for three sites",
+          "Shows how long you watched",
+          "Open source, Android"
+        ],
+        "tr": []
+      },
+      "version": "",
       "testFlightUrl": ""
     }
   ],

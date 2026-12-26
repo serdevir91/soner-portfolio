@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// Vercel serves the site from the domain root. GitHub Pages serves it from
-// /soner-portfolio/. BASE_PATH overrides both.
-const base = process.env.BASE_PATH || (process.env.VERCEL ? '/' : '/soner-portfolio/');
+// Relative addresses: the same build works at erdevirlabs.com/portfolio/ and in the
+// GitHub Pages copy at /soner-portfolio/. BASE_PATH overrides it.
+const base = process.env.BASE_PATH || './';
 
 export default defineConfig({
   plugins: [react()],
