@@ -926,12 +926,12 @@
       "id": "supzip",
       "name": "SupZip",
       "tagline": {
-        "en": "Powerful ZIP manager with background operations & AMOLED theme.",
-        "tr": "Arka plan işlemleri ve AMOLED temalı güçlü ZIP yöneticisi."
+        "en": "Opens, makes and tidies up archives. New engine in Rust.",
+        "tr": "Arşivleri açar, oluşturur ve düzenler. Rust ile yeni motor."
       },
       "description": {
-        "en": "SubZip is a modern file manager and archive utility focused on ZIP workflows with local processing.",
-        "tr": "SubZip, ZIP iş akışlarına odaklanan modern bir dosya yöneticisi ve arşivleme aracıdır."
+        "en": "SupZip is a file and archive manager with one engine written in Rust and two interfaces: a phone app, and a PC app with tabs, two panes and keyboard control. All work runs on the device.",
+        "tr": "SupZip, Rust ile yazılmış tek motoru ve iki ayrı arayüzü olan bir dosya ve arşiv yöneticisidir: telefon uygulaması ile sekmeli, iki panelli ve klavyeyle kullanılan PC uygulaması. Tüm işlemler cihazda yapılır."
       },
       "icon": "apps/supzip/icon.png",
       "category": {
@@ -946,26 +946,29 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=www.subzip.app",
       "githubUrl": "https://github.com/serdevir91/supzip",
       "screenshots": [
-        "apps/supzip/ss1.png",
-        "apps/supzip/ss2.png",
-        "apps/supzip/ss3.png",
-        "apps/supzip/ss.png"
+        "apps/supzip/pc-files.webp",
+        "apps/supzip/phone-home.webp",
+        "apps/supzip/phone-archive.webp",
+        "apps/supzip/phone-clean.webp",
+        "apps/supzip/pc-archive.webp",
+        "apps/supzip/pc-space.webp",
+        "apps/supzip/pc-dark.webp"
       ],
       "features": {
         "en": [
-          "ZIP compression & extraction",
-          "Local-first privacy",
-          "Background Queue",
-          "AMOLED Dark Mode"
+          "Opens ZIP, 7z, RAR, TAR, XZ and ZST",
+          "AES-256 passwords for ZIP and 7z",
+          "Look inside before unpacking",
+          "Space map and duplicate finder"
         ],
         "tr": [
-          "ZIP sıkıştırma ve çıkarma",
-          "Yerel öncelikli gizlilik",
-          "Arka Plan Kuyruğu",
-          "AMOLED Koyu Mod"
+          "ZIP, 7z, RAR, TAR, XZ ve ZST açar",
+          "ZIP ve 7z için AES-256 şifre",
+          "Çıkarmadan içine bakma",
+          "Alan haritası ve kopya bulucu"
         ]
       },
-      "version": "1.1.2",
+      "version": "2.0.0",
       "microsoftStoreUrl": "https://apps.microsoft.com/detail/9MV22F9W72FC",
       "testFlightUrl": "",
       "webUrl": "https://serdevir91.github.io/supzip/"
