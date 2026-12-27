@@ -27,7 +27,7 @@ function SiteMenu({ lang }) {
   return (
     <header className="sitebar">
       <div className="wrap">
-        <a href="https://erdevirlabs.com/" className="brand"><img src="https://erdevirlabs.com/icons/studio.svg" alt="" width="30" height="30" />Erdevir Labs</a>
+        <a href="https://erdevirlabs.com/" className="brand"><img src="https://erdevirlabs.com/icons/mark.svg" alt="" width="30" height="28" />Erdevir <span>Labs</span></a>
         <nav aria-label="Erdevir Labs">
           <a href="https://erdevirlabs.com/">{tx.menuApps}</a>
           <a href="#top" aria-current="page">{tx.menuPortfolio}</a>

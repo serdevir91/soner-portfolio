@@ -37,7 +37,7 @@
 .row { display: grid; grid-template-columns: 3.5rem minmax(0, 1.6fr) minmax(0, 1fr); gap: .3rem 1.3rem; align-items: center; }
 .rows > .row { padding-block: .85rem; }
 .row img, .mono-icon { width: 3.5rem; height: 3.5rem; border-radius: .85rem; }
-.mono-icon { display: grid; place-items: center; background: var(--accent); color: #fff; font-size: 1.6rem; font-weight: 780; }
+.mono-icon { display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 1.6rem; font-weight: 780; }
 .row h3 a { text-decoration: none; }
 .row h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .get { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-weight: 600; }
