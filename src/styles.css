@@ -51,7 +51,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
@@ -83,6 +83,24 @@ p { margin: 0; }
 
 /* coloured stage with the navigation */
 .stage { background: var(--stage); color: #fff; }
+/* menu of erdevirlabs.com (assets/site.css there, .top) */
+.sitebar { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); }
+.sitebar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
+.sitebar .brand { display: flex; align-items: center; gap: .6rem; font-size: 1.15rem; }
+.sitebar .brand img { border-radius: .45rem; }
+.sitebar nav { display: flex; gap: .3rem; }
+.sitebar nav a { display: flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border-radius: .6rem; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.sitebar nav a:hover { background: var(--bg-2); }
+.sitebar nav a[aria-current] { background: var(--text); color: var(--bg); }
+@media (max-width: 34rem) {
+  .sitebar nav { gap: 0; }
+  .sitebar nav a { padding: 0 .5rem; font-size: 1rem; }
+  .sitebar .wrap { gap: .4rem; }
+  .sitebar .brand { font-size: 1rem; }
+  .sitebar .brand img { display: none; }
+}
+@media (max-width: 25rem) { .sitebar .brand { font-size: .9rem; } .sitebar nav a { padding: 0 .4rem; font-size: .9rem; } }
+
 .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.4rem; }
 .brand { font-weight: 750; font-stretch: 112%; font-size: 1.2rem; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }
 .top nav { display: flex; align-items: center; gap: 1.6rem; }
@@ -135,7 +153,6 @@ p { margin: 0; }
   .top nav { gap: 1.1rem; }
   .top .nav-sec { display: none; }
 }
-@media (max-width: 26rem) { .top .nav-labs { display: none; } }
 
 /* segmented control */
 .seg { display: inline-flex; padding: 4px; border-radius: .6rem; background: var(--card); border: 1px solid var(--line); }
@@ -154,6 +171,7 @@ p { margin: 0; }
 }
 
 @media print {
+  .sitebar { display: none; }
   .stage, .foot, .cv-toolbar { display: none !important; }
   body { background: #fff; }
   .cv-page { padding: 0; }

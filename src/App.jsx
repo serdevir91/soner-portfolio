@@ -21,18 +21,34 @@ const store = (key, value) => {
   try { localStorage.setItem(key, value); } catch { /* private mode */ }
 };
 
-function Nav({ lang, setLang, theme, setTheme, route, studio }) {
+// The menu of erdevirlabs.com. It is the same on every page there (tools/build.py, top()).
+function SiteMenu({ lang }) {
+  const tx = UI[lang];
+  return (
+    <header className="sitebar">
+      <div className="wrap">
+        <a href="https://erdevirlabs.com/" className="brand"><img src="https://erdevirlabs.com/icons/studio.svg" alt="" width="30" height="30" />Erdevir Labs</a>
+        <nav aria-label="Erdevir Labs">
+          <a href="https://erdevirlabs.com/">{tx.menuApps}</a>
+          <a href="#top" aria-current="page">{tx.menuPortfolio}</a>
+          <a href="https://erdevirlabs.com/contact/?about=portfolio">{tx.contact}</a>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+function Nav({ lang, setLang, theme, setTheme, route }) {
   const tx = UI[lang];
   const links = [
-    ['#experience', tx.experience], ['#projects', tx.projectsShort], ['#apps', tx.apps], ['#contact', tx.contact],
+    ['#experience', tx.experience], ['#projects', tx.projectsShort], ['#apps', tx.apps],
   ];
   return (
-    <header className="top wrap">
+    <div className="top wrap">
       <a href="#top" className="brand">Soner Erdevir</a>
       <nav aria-label={tx.menu}>
         {links.map(([href, label]) => <a key={href} href={href} className="nav-sec">{label}</a>)}
         <a href="#/cv" aria-current={route === 'cv' ? 'page' : undefined}>CV</a>
-        {studio?.url && <a href={studio.url} className="nav-labs">{studio.name}</a>}
         <button type="button" className="nav-btn" onClick={() => setLang(lang === 'tr' ? 'en' : 'tr')} aria-label={tx.language}>
           {lang === 'tr' ? 'EN' : 'TR'}
         </button>
@@ -40,7 +56,7 @@ function Nav({ lang, setLang, theme, setTheme, route, studio }) {
           {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
         </button>
       </nav>
-    </header>
+    </div>
   );
 }
 
@@ -96,9 +112,10 @@ export default function App() {
     );
   }
 
-  const nav = <Nav lang={lang} setLang={setLang} theme={theme} setTheme={setTheme} route={route} studio={published.studio} />;
+  const nav = <Nav lang={lang} setLang={setLang} theme={theme} setTheme={setTheme} route={route} />;
   return (
     <>
+      <SiteMenu lang={lang} />
       {route === 'cv'
         ? <><div className="stage">{nav}</div><CvPage data={published} lang={lang} /></>
         : <Site data={published} lang={lang} nav={nav} />}

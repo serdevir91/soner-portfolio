@@ -234,6 +234,7 @@ function Contact({ data, tx }) {
             {p.linkedin && <a href={p.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
             {p.github && <a href={p.github} target="_blank" rel="noreferrer">GitHub</a>}
             <a href="#/cv">{tx.viewCv}</a>
+            <a href="https://erdevirlabs.com/contact/?about=portfolio">{tx.askForm}</a>
           </p>
         </div>
       </div>
