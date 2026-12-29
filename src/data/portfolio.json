@@ -20,10 +20,20 @@
       "tr": "Mekanik sistemleri tasarlıyor, simüle ediyor ve üretiyorum; işi hızlandıran yazılımları da kendim yazıyorum."
     },
     "bio": {
-      "en": "Results-driven Mechanical Engineer (graduated 3rd of class) with a strong foundation in mechanical design, CAD modeling, structural FEA, and advanced fabrication. Proven leadership as TUSAŞ Lift Up R&D Project Team Leader and TÜBİTAK Electric Vehicle Mechanical Captain. Experienced in delivering end-to-end engineering solutions—from conceptual CAD and FEA validation to CNC manufacturing and testing—with a primary focus on lightweight design, durability, and sustainable mobility.",
-      "tr": "Makine mühendisliği bölümünü dönem 3.sü olarak tamamlamış; mekanik tasarım, CAD modelleme, yapısal analiz (FEA) ve gelişmiş imalat teknikleri konularında güçlü bir temele sahip, motivasyonu yüksek ve sonuç odaklı bir Makine Mühendisiyim. TUSAŞ Lift Up Ar-Ge projesinde Takım Liderliği ve TÜBİTAK Efficiency Challenge elektrikli araç takımında Mekanik Bölüm Kaptanlığı gibi önemli liderlik rolleri üstlendim. Konsept tasarımdan FEA doğrulamasına, CNC imalatından test ve kalite kontrol aşamalarına kadar uçtan uca mühendislik çözümleri sunma konusunda kanıtlanmış bir başarı geçmişine sahibim. Çalışmalarımda özellikle hafif tasarım, dayanıklılık ve sürdürülebilir mobilite sistemlerine odaklanıyorum."
+      "en": "I work as a Design Engineer at Robolego. Results-driven Mechanical Engineer (graduated 3rd of class) with a strong foundation in mechanical design, CAD modeling, structural FEA, and advanced fabrication. Proven leadership as TUSAŞ Lift Up R&D Project Team Leader and TÜBİTAK Electric Vehicle Mechanical Captain. Experienced in delivering end-to-end engineering solutions—from conceptual CAD and FEA validation to CNC manufacturing and testing—with a primary focus on lightweight design, durability, and sustainable mobility.",
+      "tr": "Robolego'da tasarım mühendisi olarak çalışıyorum. Makine mühendisliği bölümünü dönem 3.sü olarak tamamlamış; mekanik tasarım, CAD modelleme, yapısal analiz (FEA) ve gelişmiş imalat teknikleri konularında güçlü bir temele sahip, motivasyonu yüksek ve sonuç odaklı bir Makine Mühendisiyim. TUSAŞ Lift Up Ar-Ge projesinde Takım Liderliği ve TÜBİTAK Efficiency Challenge elektrikli araç takımında Mekanik Bölüm Kaptanlığı gibi önemli liderlik rolleri üstlendim. Konsept tasarımdan FEA doğrulamasına, CNC imalatından test ve kalite kontrol aşamalarına kadar uçtan uca mühendislik çözümleri sunma konusunda kanıtlanmış bir başarı geçmişine sahibim. Çalışmalarımda özellikle hafif tasarım, dayanıklılık ve sürdürülebilir mobilite sistemlerine odaklanıyorum."
     },
     "highlights": [
+      {
+        "value": {
+          "en": "Now",
+          "tr": "Şimdi"
+        },
+        "label": {
+          "en": "Design Engineer at Robolego",
+          "tr": "Robolego'da Tasarım Mühendisi"
+        }
+      },
       {
         "value": {
           "en": "3rd",
@@ -39,13 +49,6 @@
         "label": {
           "en": "R&D and EV teams",
           "tr": "Ar-Ge ve EV takımı"
-        }
-      },
-      {
-        "value": "-15%",
-        "label": {
-          "en": "chassis mass via FEA",
-          "tr": "FEA ile şasi kütlesi"
         }
       },
       {
@@ -69,8 +72,8 @@
     {
       "id": "exp_robolego",
       "role": {
-        "en": "Mechanical Design Engineer",
-        "tr": "Makine Tasarım Mühendisi"
+        "en": "Design Engineer",
+        "tr": "Tasarım Mühendisi"
       },
       "company": {
         "en": "Robolego",

@@ -1,20 +1,22 @@
 /* Layout of the portfolio page. Shared look with erdevirlabs.com (assets/site.css there). */
 .lead { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(3rem, 6vw, 5rem); }
-.lead h1 { font-size: clamp(3.2rem, 8.6vw, 7.2rem); line-height: .92; letter-spacing: -.045em; font-weight: 820; }
-.lead .line { margin-top: 1.4rem; font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.35; font-weight: 550; max-width: 34rem; }
-.lead .now { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin-top: 1.6rem; font-weight: 500; }
-.photo { width: min(100%, 30rem); height: auto; justify-self: end; aspect-ratio: 1; object-fit: cover; border-radius: 1.4rem; box-shadow: 0 2.2rem 3.5rem -1rem rgba(0, 0, 0, .45); }
+.lead h1 { font-size: clamp(3.4rem, 9.4vw, 8.4rem); line-height: .88; letter-spacing: -.06em; font-weight: 640; }
+.lead .line { margin-top: 1.4rem; font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.35; color: #a3aaa7; max-width: 34rem; }
+.lead .now { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin-top: 1.6rem; color: #a3aaa7; }
+.lead .now span:first-child { color: #86f0c4; font-weight: 600; }
+.photo { width: min(100%, 30rem); height: auto; justify-self: end; aspect-ratio: 1; object-fit: cover; border-radius: 1.6rem; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14); rotate: 4deg; transition: rotate .5s cubic-bezier(.3, 1.35, .5, 1); }
+.photo:hover { rotate: 0deg; }
 .go { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.8rem; }
 
-.facts { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-top: clamp(3.5rem, 7vw, 6rem); }
+.facts { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-top: clamp(5rem, 10vw, 9rem); }
 .facts .txt { font-size: 1.25rem; line-height: 1.5; max-width: 42rem; }
 .facts dl { margin: 0; display: grid; align-content: start; gap: .9rem; }
 .facts dl > div { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
-.facts dt { font-size: 2.3rem; line-height: 1; font-weight: 780; letter-spacing: -.03em; color: var(--accent); }
+.facts dt { font-size: 2rem; line-height: 1; font-weight: 640; letter-spacing: -.045em; color: var(--accent); }
 .facts dd { margin: 0; font-weight: 550; }
 
-.list { padding-top: clamp(3.5rem, 7vw, 6rem); }
-.big { margin: 0 0 1.4rem; font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.05; letter-spacing: -.03em; font-weight: 780; }
+.list { padding-top: clamp(5rem, 10vw, 9rem); }
+.big { margin: 0 0 2rem; font-size: clamp(2.6rem, 6.4vw, 5.6rem); line-height: .98; letter-spacing: -.05em; font-weight: 640; }
 .under { margin: -.4rem 0 1.6rem; font-size: 1.15rem; max-width: 38rem; }
 .rows { list-style: none; margin: 0; padding: 0; }
 .rows > li { padding: 1.1rem .9rem; margin-inline: -.9rem; border-radius: .9rem; }
@@ -29,14 +31,16 @@
 
 .works { display: grid; gap: clamp(2rem, 4vw, 3.2rem); }
 .work { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: .8rem clamp(1.5rem, 4vw, 4rem); }
-.work h3 { font-size: clamp(1.4rem, 2.2vw, 1.8rem); line-height: 1.12; font-weight: 760; letter-spacing: -.02em; }
+.work h3 { font-size: clamp(1.4rem, 2.2vw, 1.8rem); line-height: 1.12; font-weight: 640; letter-spacing: -.035em; }
 .work .sub { margin-top: .5rem; font-weight: 550; }
 .work .org { margin-top: .5rem; }
 .tags { margin-top: .9rem; color: var(--muted); }
 
 .row { display: grid; grid-template-columns: 3.5rem minmax(0, 1.6fr) minmax(0, 1fr); gap: .3rem 1.3rem; align-items: center; }
 .rows > .row { padding-block: .85rem; }
-.row img, .mono-icon { width: 3.5rem; height: 3.5rem; border-radius: .85rem; }
+.row img, .mono-icon { width: 3.5rem; height: 3.5rem; border-radius: 24%; rotate: -6deg; transition: rotate .5s cubic-bezier(.3, 1.35, .5, 1), scale .5s cubic-bezier(.3, 1.35, .5, 1); }
+.row:nth-child(even) img { rotate: 6deg; }
+.row:hover img { rotate: 0deg; scale: 1.12; }
 .mono-icon { display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 1.6rem; font-weight: 780; }
 .row h3 a { text-decoration: none; }
 .row h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
@@ -54,8 +58,8 @@
 .refs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 4rem); }
 .refs .get { margin-top: .6rem; font-weight: 550; }
 
-.who { margin-top: clamp(3.5rem, 7vw, 6rem); background: var(--who); color: #f4f5f7; }
-.who .wrap { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3.5rem, 7vw, 6rem); }
+.who { margin-top: clamp(5rem, 10vw, 9rem); background: var(--who); color: #f4f5f7; }
+.who .wrap { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(5rem, 10vw, 9rem); }
 .who .txt { font-size: 1.15rem; max-width: 38rem; }
 .who .get a { color: inherit; }
 .reach { display: grid; gap: 1rem; align-content: center; justify-items: start; }

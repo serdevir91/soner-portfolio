@@ -73,7 +73,7 @@ function Footer({ name, studio, github }) {
 export default function App() {
   const [route, setRoute] = useState(readHash);
   const [lang, setLang] = useState(() => stored('portfolio_lang', navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en'));
-  const [theme, setTheme] = useState(() => stored('portfolio_theme', window.matchMedia?.('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  const [theme, setTheme] = useState(() => stored('portfolio_theme', 'dark'));
 
   useEffect(() => {
     const onHash = () => {
