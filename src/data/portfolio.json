@@ -1685,48 +1685,6 @@
       "version": ""
     },
     {
-      "id": "stokapp",
-      "name": "Stokapp",
-      "tagline": {
-        "en": "Modern inventory & stock management system with financial analytics.",
-        "tr": "Finansal analizler sunan modern stok ve envanter yönetim sistemi."
-      },
-      "description": {
-        "en": "Stokapp is an intuitive stock and inventory tracking web application built with React, Vite, and Tailwind CSS.",
-        "tr": "Stokapp; React, Vite ve Tailwind CSS ile geliştirilmiş sezgisel bir stok ve envanter takip web uygulamasıdır."
-      },
-      "icon": "apps/stokapp/icon.png",
-      "category": {
-        "en": "Business / Finance",
-        "tr": "İş & Finans"
-      },
-      "platforms": [
-        "Web",
-        "Windows"
-      ],
-      "playStoreUrl": "",
-      "githubUrl": "https://github.com/serdevir91/Stokapp",
-      "screenshots": [],
-      "features": {
-        "en": [
-          "Fast stock operations",
-          "Red alert threshold warnings",
-          "Profit/loss charts",
-          "Excel integration"
-        ],
-        "tr": [
-          "Hızlı stok işlemleri",
-          "Kritik stok uyarısı",
-          "Kâr/zarar grafikleri",
-          "Excel entegrasyonu"
-        ]
-      },
-      "version": "1.0.0",
-      "microsoftStoreUrl": "",
-      "webUrl": "https://erdevirlabs.com/apps/stokapp/",
-      "testFlightUrl": ""
-    },
-    {
       "id": "doomscroll",
       "name": "Doomscroll",
       "tagline": {
