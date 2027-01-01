@@ -98,7 +98,8 @@ p { margin: 0; }
   .sitebar nav a { padding: 0 .5rem; }
   .sitebar .brand { gap: .45rem; font-size: 1rem; }
 }
-@media (max-width: 23rem) { .sitebar nav a { padding: 0 .3rem; font-size: .88rem; } .sitebar .brand span { display: none; } }
+@media (max-width: 30rem) { .sitebar .brand span { display: none; } .sitebar nav a { padding: 0 .4rem; font-size: .9rem; } }
+@media (max-width: 23rem) { .sitebar nav a { padding: 0 .25rem; font-size: .84rem; } }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.4rem; }
 .brand { font-weight: 750; font-stretch: 112%; font-size: 1.2rem; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }

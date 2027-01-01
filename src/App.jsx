@@ -31,6 +31,7 @@ function SiteMenu({ lang }) {
         <nav aria-label="Erdevir Labs">
           <a href="https://erdevirlabs.com/">{tx.menuApps}</a>
           <a href="#top" aria-current="page">{tx.menuPortfolio}</a>
+          <a href="https://erdevirlabs.com/office/">{tx.menuOffice}</a>
           <a href="https://erdevirlabs.com/contact/?about=portfolio">{tx.contact}</a>
         </nav>
       </div>
